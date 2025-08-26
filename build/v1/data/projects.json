@@ -1,0 +1,28 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Task Management WebApp",
+      "description": "Full-stack Task Management platform developed using MERN stack",
+      "videoUrl": "https://drive.google.com/file/d/1Rfp5_1AAJqXjcZWlHQoMTrY_EQF_SNyr/view?usp=sharing",
+      "category": "Web Development",
+      "thumbnail": "https://media.istockphoto.com/id/1492645918/photo/survey-form-concept-businessman-using-laptops-do-online-checklist-surveys-questionnaire-with.jpg?s=612x612&w=0&k=20&c=lqbzWDBLxqRe99kOz2GwfWDRzkVduf2BvUzn1NBGh7Q="
+    },
+    {
+      "id": 2,
+      "title": "Gallery WebApp",
+      "description": "Gallery Web application using MERN Stack with Authentication",
+      "videoUrl": "https://onedrive.live.com/?qt=allmyphotos&photosData=%2Fshare%2F0529FE5E07F8245D%21sba3f87e412034de3900ee65b9b870851%3Fithint%3Dvideo%26e%3DY8032v%26migratedtospo%3Dtrue&cid=0529FE5E07F8245D&id=0529FE5E07F8245D%21sba3f87e412034de3900ee65b9b870851&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy8wNTI5ZmU1ZTA3ZjgyNDVkL0VlU0hQN29ERXVOTmtBN21XNXVIQ0ZFQlduUzB2cm1ON2pCdHNTcUVLVkl6cGc%5FZT1ZODAzMnY&v=photos",
+      "category": "Web Development",
+      "thumbnail": "https://roytuts.com/wp-content/uploads/2022/04/image.png"
+    },
+    {
+      "id": 3,
+      "title": "Salon Appointment System",
+      "description": "Salon Appointment Booking System with Admin and User Roles",
+      "videoUrl": "https://drive.google.com/file/d/1-lk2l7-mnzHuEJ9E4gYPlto6MzteeukD/view?usp=sharing",
+      "category": "Web Development",
+      "thumbnail": "https://simplybook.me/build/images/video-tutorials/categories/video-mockup__beauty.64e01daa.png"
+    }
+  ]
+}

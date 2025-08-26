@@ -1,0 +1,74 @@
+$ cd /workspace/react_template && pnpm run build
+
+> projecthub@0.0.0 build /workspace/react_template
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 16 modules transformed.
+x Build failed in 705ms
+error during build:
+[vite:css] [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- /workspace/react_template/tailwind.config.js
+file: /workspace/react_template/src/index.css:undefined:NaN
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/react_template/tailwind.config.js:2:27
+    at evalModule (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:52:26
+    at loadConfig (/workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:62:6)
+    at getTailwindConfig (/workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:71:116)
+ ELIFECYCLE  Command failed with exit code 1.
+$ cd /workspace/react_template && pnpm add tailwindcss-animate
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 122, reused 122, downloaded 0, added 0
+Progress: resolved 271, reused 271, downloaded 0, added 0
+ WARN  5 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2
+Packages: +1
++
+Progress: resolved 402, reused 361, downloaded 0, added 1, done
+
+dependencies:
++ tailwindcss-animate 1.0.7
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 3.8s using pnpm v10.15.0
+$ cd /workspace/react_template && pnpm run build
+
+
+> projecthub@0.0.0 build /workspace/react_template
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 12 modules transformed.
+x Build failed in 493ms
+error during build:
+[vite:css] [postcss] Cannot find module '@tailwindcss/aspect-ratio'
+Require stack:
+- /workspace/react_template/tailwind.config.js
+file: /workspace/react_template/src/index.css:undefined:NaN
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/react_template/tailwind.config.js:3:20
+    at evalModule (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/react_template/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:52:26
+    at loadConfig (/workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:62:6)
+    at getTailwindConfig (/workspace/react_template/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:71:116)
+ ELIFECYCLE  Command failed with exit code 1.
